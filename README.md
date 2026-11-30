@@ -18,6 +18,7 @@ Live: https://obsidianclone.abacusai.app
 | Tags | `#tag` anywhere in a note. Tags are extracted on save and listed in the sidebar with note counts. (`GET /api/notes?tagId=` supports filtering; the sidebar list is not clickable yet.) |
 | Search | `Ctrl/Cmd + K` full-text search over titles and content. |
 | Graph view | Force-directed graph of notes (nodes) and wikilinks (edges); click a node to open it. |
+| Export | One click in the Explorer header downloads the whole vault as a zip of `.md` files that mirrors the folder tree (opens directly in Obsidian). |
 | Themes | Dark by default (purple accent), light mode toggle. |
 | PWA | Installable from the browser (web manifest + icons). |
 
